@@ -24,7 +24,7 @@
 		handle_selected_tracks_action,
 	} from '#lib/menus.ts'
 	import { ipc_renderer } from '#lib/window.ts'
-	import { tracks_page_item_ids } from '#routes/playlist/[id]/+page.svelte'
+	import { tracks_page_item_ids } from '#routes/playlist/[id]/playlist.ts'
 	import { onDestroy } from 'svelte'
 
 	interface Props {

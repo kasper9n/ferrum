@@ -15,7 +15,7 @@
 	import { dragged } from '../lib/drag-drop'
 	import { tracklist_actions } from '#lib/page.ts'
 	import { goto } from '$app/navigation'
-	import { current_playlist_id } from '#routes/playlist/[id]/+page.svelte'
+	import { current_playlist_id } from '#routes/playlist/[id]/playlist.ts'
 	import { prevent_default_self } from '#lib/helpers.ts'
 	import { resolve } from '$app/paths'
 

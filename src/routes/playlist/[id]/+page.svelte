@@ -1,22 +1,3 @@
-<script lang="ts" module>
-	export const sort_key = writable('index')
-	export const sort_desc = writable(true)
-	export let current_playlist_id = writable('')
-	current_playlist_id.subscribe((id) => {
-		// Cannot call get_default_sort_desc() here because it
-		// would be called before addon gets initialized
-		if (id === 'root') {
-			sort_key.set('dateAdded')
-			sort_desc.set(true)
-		} else {
-			sort_key.set('index')
-			sort_desc.set(true)
-		}
-	})
-	export const group_album_tracks = writable(true)
-	export const tracks_page_item_ids = writable<TracksPage['itemIds']>([])
-</script>
-
 <script lang="ts">
 	import {
 		move_tracks,
@@ -39,9 +20,8 @@
 	import { onDestroy, onMount } from 'svelte'
 	import { dragged } from '#lib/drag-drop.ts'
 	import * as DragGhost from '#components/DragGhost.svelte'
-	import type { ItemId, Track, TracksPage } from 'ferrum-addon'
+	import type { ItemId, Track } from 'ferrum-addon'
 	import Header from '#components/Header.svelte'
-	import { writable } from 'svelte/store'
 	import { SvelteSelection } from '#lib/selection.ts'
 	import {
 		get_show_in_playlists_tree,
@@ -51,6 +31,13 @@
 	import type { SelectedTracksAction } from '#electron/typed_ipc.ts'
 	import { RefreshLevel, VirtualGrid, type Column } from '#lib/virtual-grid.svelte.ts'
 	import { filter } from '#components/Filter.svelte'
+	import {
+		current_playlist_id,
+		group_album_tracks,
+		sort_desc,
+		sort_key,
+		tracks_page_item_ids,
+	} from './playlist.ts'
 
 	let tracklist_element: HTMLDivElement | undefined = $state()
 

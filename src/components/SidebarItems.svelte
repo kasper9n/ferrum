@@ -35,7 +35,7 @@
 	import * as dragGhost from './DragGhost.svelte'
 	import { ipc_renderer } from '#lib/window.ts'
 	import { check_shortcut, mousedown_link } from '#lib/helpers.ts'
-	import { current_playlist_id } from '#routes/playlist/[id]/+page.svelte'
+	import { current_playlist_id } from '#routes/playlist/[id]/playlist.ts'
 	import { tracklist_actions } from '#lib/page.ts'
 	import { resolve } from '$app/paths'
 	import { goto } from '$app/navigation'
