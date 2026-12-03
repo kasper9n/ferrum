@@ -139,10 +139,11 @@
 						width="24"
 						viewBox="-8 -8 40 40"
 						height="24"
-						><path
-							d="M2 7h-2v-2h2c3.49 0 5.48 1.221 6.822 2.854-.41.654-.754 1.312-1.055 1.939-1.087-1.643-2.633-2.793-5.767-2.793zm16 10c-3.084 0-4.604-1.147-5.679-2.786-.302.627-.647 1.284-1.06 1.937 1.327 1.629 3.291 2.849 6.739 2.849v3l6-4-6-4v3zm0-10v3l6-4-6-4v3c-5.834 0-7.436 3.482-8.85 6.556-1.343 2.921-2.504 5.444-7.15 5.444h-2v2h2c5.928 0 7.543-3.511 8.968-6.609 1.331-2.893 2.479-5.391 7.032-5.391z"
-						/></svg
 					>
+						<path
+							d="M2 7h-2v-2h2c3.49 0 5.48 1.221 6.822 2.854-.41.654-.754 1.312-1.055 1.939-1.087-1.643-2.633-2.793-5.767-2.793zm16 10c-3.084 0-4.604-1.147-5.679-2.786-.302.627-.647 1.284-1.06 1.937 1.327 1.629 3.291 2.849 6.739 2.849v3l6-4-6-4v3zm0-10v3l6-4-6-4v3c-5.834 0-7.436 3.482-8.85 6.556-1.343 2.921-2.504 5.444-7.15 5.444h-2v2h2c5.928 0 7.543-3.511 8.968-6.609 1.331-2.893 2.479-5.391 7.032-5.391z"
+						/>
+					</svg>
 				</div>
 			</button>
 			<button
@@ -238,10 +239,11 @@
 						width="24"
 						height="24"
 						viewBox="-8 -8 40 40"
-						><path
-							d="M2 12c0 .999.381 1.902.989 2.604l-1.098.732-.587.392c-.814-1.025-1.304-2.318-1.304-3.728 0-3.313 2.687-6 6-6h9v-3l6 4-6 4v-3h-9c-2.206 0-4 1.794-4 4zm20.696-3.728l-.587.392-1.098.732c.608.702.989 1.605.989 2.604 0 2.206-1.795 4-4 4h-9v-3l-6 4 6 4v-3h9c3.313 0 6-2.687 6-6 0-1.41-.489-2.703-1.304-3.728z"
-						/></svg
 					>
+						<path
+							d="M2 12c0 .999.381 1.902.989 2.604l-1.098.732-.587.392c-.814-1.025-1.304-2.318-1.304-3.728 0-3.313 2.687-6 6-6h9v-3l6 4-6 4v-3h-9c-2.206 0-4 1.794-4 4zm20.696-3.728l-.587.392-1.098.732c.608.702.989 1.605.989 2.604 0 2.206-1.795 4-4 4h-9v-3l-6 4 6 4v-3h9c3.313 0 6-2.687 6-6 0-1.41-.489-2.703-1.304-3.728z"
+						/>
+					</svg>
 				</div>
 			</button>
 		</div>
@@ -282,10 +284,11 @@
 					stroke-linecap="round"
 					stroke-linejoin="round"
 					class="lucide lucide-audio-lines-icon lucide-audio-lines"
-					><path d="M2 10v3" /><path d="M6 6v11" /><path d="M10 3v18" /><path d="M14 8v7" /><path
-						d="M18 5v13"
-					/><path d="M22 10v3" /></svg
 				>
+					<path d="M2 10v3" /><path d="M6 6v11" /><path d="M10 3v18" /><path d="M14 8v7" /><path
+						d="M18 5v13"
+					/><path d="M22 10v3" />
+				</svg>
 			</div>
 		</button>
 		<button type="button" class="volume-icon" tabindex="-1" onclick={volume.toggle}>
@@ -381,100 +384,100 @@
 </div>
 
 <style lang="sass">
-	svg
-		fill: var(--icon-color)
-		display: block
-	.player
-		display: flex
-		height: 80px
-		padding: 8px
-		box-sizing: border-box
-		align-items: center
-		border-top: 1px solid var(--border-color)
-		background-color: var(--player-bg-color)
-		&:not(:hover).dev
-			background: linear-gradient(90deg, hsl(205deg 60% 15%), hsl(280deg 60% 15%))
-	.stopped
-		.time-bar, .side-controls, .previous, .next, .play-pause.cannot-play
-			pointer-events: none
-			opacity: 0.35
-	.left
-		width: 30%
-		display: flex
-		align-items: center
+svg
+	fill: var(--icon-color)
+	display: block
+.player
+	display: flex
+	height: 80px
+	padding: 8px
+	box-sizing: border-box
+	align-items: center
+	border-top: 1px solid var(--border-color)
+	background-color: var(--player-bg-color)
+	&:not(:hover).dev
+		background: linear-gradient(90deg, hsl(205deg 60% 15%), hsl(280deg 60% 15%))
+.stopped
+	.time-bar, .side-controls, .previous, .next, .play-pause.cannot-play
+		pointer-events: none
+		opacity: 0.35
+.left
+	width: 30%
+	display: flex
+	align-items: center
+	height: 100%
+	.cover
 		height: 100%
-		.cover
-			height: 100%
-		img
-			height: 100%
-			max-width: 120px
-			object-fit: contain
-		svg
-			height: 100%
-			padding: 18px
-			width: auto
-			box-sizing: border-box
-			background: var(--empty-cover-bg-color)
-			fill: var(--empty-cover-color)
-			border-radius: 2px
-		.name
-			margin-left: 15px
-			font-size: 14px
-		.artist
-			margin-left: 15px
-			font-size: 12px
-			opacity: 0.8
-	.middle
-		width: 40%
-	.right
-		width: 30%
-		display: flex
-		justify-content: flex-end
-		align-items: center
-		padding-right: 8px
+	img
+		height: 100%
+		max-width: 120px
+		object-fit: contain
+	svg
+		height: 100%
+		padding: 18px
+		width: auto
 		box-sizing: border-box
-	button
-		background-color: transparent
-		outline: none
-		border: none
-		padding: 0px
-	button.side-controls
-		margin: 0px 18px
-		svg
-			opacity: 0.8
-		&.on svg
-			opacity: 0.9
-	button.play-pause
-		margin: 0px 14px
-	.controls
-		display: flex
-		justify-content: center
-		align-items: center
-	.time-bar
-		display: flex
-		align-items: center
-		margin-bottom: 2px
-		.current-time
-			text-align: right
-		small
-			font-size: 13px
-			opacity: 0.5
-			min-width: 40px
-			font-family: 'Open Sans' // for monospace digits
-	.on svg
-		fill: var(--icon-highlight-color)
-	.on .lyrics-icon
-		stroke: var(--icon-highlight-color)
-	button.volume-icon
-		width: 24px
-		padding-right: 4px
-		box-sizing: content-box
-		.high
-			translate: 4px
-		.low
-			translate: 2px
-	.lyrics-icon
-		width: 18px
-		height: 18px
-		stroke-width: 2.4
+		background: var(--empty-cover-bg-color)
+		fill: var(--empty-cover-color)
+		border-radius: 2px
+	.name
+		margin-left: 15px
+		font-size: 14px
+	.artist
+		margin-left: 15px
+		font-size: 12px
+		opacity: 0.8
+.middle
+	width: 40%
+.right
+	width: 30%
+	display: flex
+	justify-content: flex-end
+	align-items: center
+	padding-right: 8px
+	box-sizing: border-box
+button
+	background-color: transparent
+	outline: none
+	border: none
+	padding: 0px
+button.side-controls
+	margin: 0px 18px
+	svg
+		opacity: 0.8
+	&.on svg
+		opacity: 0.9
+button.play-pause
+	margin: 0px 14px
+.controls
+	display: flex
+	justify-content: center
+	align-items: center
+.time-bar
+	display: flex
+	align-items: center
+	margin-bottom: 2px
+	.current-time
+		text-align: right
+	small
+		font-size: 13px
+		opacity: 0.5
+		min-width: 40px
+		font-family: 'Open Sans' // for monospace digits
+.on svg
+	fill: var(--icon-highlight-color)
+.on .lyrics-icon
+	stroke: var(--icon-highlight-color)
+button.volume-icon
+	width: 24px
+	padding-right: 4px
+	box-sizing: content-box
+	.high
+		translate: 4px
+	.low
+		translate: 2px
+.lyrics-icon
+	width: 18px
+	height: 18px
+	stroke-width: 2.4
 </style>

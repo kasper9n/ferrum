@@ -188,40 +188,40 @@
 </aside>
 
 <style lang="sass">
-	aside
-		width: 230px
-		min-width: 230px
-		display: flex
-		flex-direction: column
-		background-color: hsla(0, 0%, 0%, 0.7)
-		box-shadow: inset -6px 0px 6px -6px #000000
-	.titlebar
-		-webkit-app-region: drag
-		height: var(--titlebar-height)
-		flex-shrink: 0
-	.content
-		padding-top: 5px
-		overflow-y: auto
-		display: flex
-		flex-direction: column
-		flex-grow: 1
-		background-color: rgba(0, 0, 0, 0.01) // for scrollbar color
-		position: relative // for SidebarItems scrollToIndex
-	.spacer
-		height: 10px
-		flex-shrink: 0
-		pointer-events: none
-	.items
-		width: 100%
-		flex-grow: 1
-		font-size: 13px
-		outline: none
-		background-color: inherit
-		display: flex
-		flex-direction: column
-		&:focus .focuser
-			display: none
-	.droppable
-		box-shadow: inset 0px 0px 0px 2px var(--accent-1)
-		background-color: hsla(var(--hue), 74%, 53%, 0.1)
+aside
+	width: 230px
+	min-width: 230px
+	display: flex
+	flex-direction: column
+	background-color: hsla(0, 0%, 0%, 0.7)
+	box-shadow: inset -6px 0px 6px -6px #000000
+.titlebar
+	-webkit-app-region: drag
+	height: var(--titlebar-height)
+	flex-shrink: 0
+.content
+	padding-top: 5px
+	overflow-y: auto
+	display: flex
+	flex-direction: column
+	flex-grow: 1
+	background-color: rgba(0, 0, 0, 0.01) // for scrollbar color
+	position: relative // for SidebarItems scrollToIndex
+.spacer
+	height: 10px
+	flex-shrink: 0
+	pointer-events: none
+.items
+	width: 100%
+	flex-grow: 1
+	font-size: 13px
+	outline: none
+	background-color: inherit
+	display: flex
+	flex-direction: column
+	&:focus .focuser
+		display: none
+.droppable
+	box-shadow: inset 0px 0px 0px 2px var(--accent-1)
+	background-color: hsla(var(--hue), 74%, 53%, 0.1)
 </style>

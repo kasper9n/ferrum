@@ -27,33 +27,33 @@
 </main>
 
 <style lang="sass">
-	h1
-		margin: auto
-		font-size: 3rem
-		font-weight: 800
-		background: linear-gradient(130deg,#44bff8 10%,#3afd7b 90%)
-		background-clip: text
-		text-fill-color: transparent
-		-webkit-text-fill-color: transparent
-		position: relative
+h1
+	margin: auto
+	font-size: 3rem
+	font-weight: 800
+	background: linear-gradient(130deg,#44bff8 10%,#3afd7b 90%)
+	background-clip: text
+	text-fill-color: transparent
+	-webkit-text-fill-color: transparent
+	position: relative
 
-	h1::before
-		content: ''
-		pointer-events: none
-		position: absolute
-		inset: 0
-		will-change: contents
-		animation: show-gradient 1s ease-out forwards
-		opacity: 0
-		animation-delay: 300ms
-		width: 100%
-		height: 100%
-		filter: blur(80px)
-		transform: scale(1.2)
-		background: conic-gradient(from 150deg at 50% 50%,#00ff4d 0deg,#19e7f5 90deg,#1fa2ff 180deg,#00ffee 270deg,#1fffbf 360deg)
-		@keyframes show-gradient
-			0%
-				opacity: 0
-			100%
-				opacity: 0.7
+h1::before
+	content: ''
+	pointer-events: none
+	position: absolute
+	inset: 0
+	will-change: contents
+	animation: show-gradient 1s ease-out forwards
+	opacity: 0
+	animation-delay: 300ms
+	width: 100%
+	height: 100%
+	filter: blur(80px)
+	transform: scale(1.2)
+	background: conic-gradient(from 150deg at 50% 50%,#00ff4d 0deg,#19e7f5 90deg,#1fa2ff 180deg,#00ffee 270deg,#1fffbf 360deg)
+	@keyframes show-gradient
+		0%
+			opacity: 0
+		100%
+			opacity: 0.7
 </style>

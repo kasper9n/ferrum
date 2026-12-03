@@ -107,37 +107,37 @@
 </Modal>
 
 <style lang="sass">
-	main
-		width: 530px
-		line-height: 1.5
-		display: flex
-		flex-direction: column
-	p, ul
-		font-size: 0.95rem
-		margin-top: 0px
-	h4
-		margin-block: 1em
-	strong
-		font-weight: normal
-		background-color: hsl(0, 0%, 100%, 0.1)
-		border: 1px solid hsl(0, 0%, 100%, 0.05)
-		padding: 0.05em 0.25em
-		border-radius: 3px
+main
+	width: 530px
+	line-height: 1.5
+	display: flex
+	flex-direction: column
+p, ul
+	font-size: 0.95rem
+	margin-top: 0px
+h4
+	margin-block: 1em
+strong
+	font-weight: normal
+	background-color: hsl(0, 0%, 100%, 0.1)
+	border: 1px solid hsl(0, 0%, 100%, 0.05)
+	padding: 0.05em 0.25em
+	border-radius: 3px
+.error-box
+	background-color: hsla(0, 100%, 49%, 0.2)
+	border: 1px solid hsl(0, 100%, 49%)
+	border-radius: 5px
+	padding: 0px 10px
+	max-height: 500px
+	overflow-y: scroll
+	margin-bottom: 15px
+@media screen and (max-height: 800px)
 	.error-box
-		background-color: hsla(0, 100%, 49%, 0.2)
-		border: 1px solid hsl(0, 100%, 49%)
-		border-radius: 5px
-		padding: 0px 10px
-		max-height: 500px
-		overflow-y: scroll
-		margin-bottom: 15px
-	@media screen and (max-height: 800px)
-		.error-box
-			max-height: calc(100vh - 280px)
-	@media screen and (max-height: 400px)
-		.error-box
-			max-height: 150px
-	.buttons
-		display: flex
-		justify-content: flex-end
+		max-height: calc(100vh - 280px)
+@media screen and (max-height: 400px)
+	.error-box
+		max-height: 150px
+.buttons
+	display: flex
+	justify-content: flex-end
 </style>

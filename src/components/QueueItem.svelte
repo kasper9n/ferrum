@@ -61,34 +61,34 @@
 </div>
 
 <style lang="sass">
-	.text
-		overflow: hidden
-		white-space: nowrap
-		line-height: normal
-	p
-		margin: 0px
-		font-size: 14px
-		overflow: hidden
-		text-overflow: ellipsis
-	.artist
-		opacity: 0.75
-		font-size: 12px
-	.box
-		margin-right: 10px
-	.cover, .box
-		width: 42px
-		min-width: 42px
-		height: 42px
-		min-height: 42px
-		pointer-events: none
-	.invisible
-		opacity: 0
-	img
-		object-fit: contain
-	svg
-		padding: 12px
-		box-sizing: border-box
-		background: var(--empty-cover-bg-color)
-		fill: var(--empty-cover-color)
-		border-radius: 2px
+.text
+	overflow: hidden
+	white-space: nowrap
+	line-height: normal
+p
+	margin: 0px
+	font-size: 14px
+	overflow: hidden
+	text-overflow: ellipsis
+.artist
+	opacity: 0.75
+	font-size: 12px
+.box
+	margin-right: 10px
+.cover, .box
+	width: 42px
+	min-width: 42px
+	height: 42px
+	min-height: 42px
+	pointer-events: none
+.invisible
+	opacity: 0
+img
+	object-fit: contain
+svg
+	padding: 12px
+	box-sizing: border-box
+	background: var(--empty-cover-bg-color)
+	fill: var(--empty-cover-color)
+	border-radius: 2px
 </style>

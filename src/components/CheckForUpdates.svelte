@@ -64,8 +64,10 @@
 				onclick={() => {
 					skip_update(channel.version)
 					latest_update = null
-				}}>Skip This Version</Button
+				}}
 			>
+				Skip This Version
+			</Button>
 			<div class="grow"></div>
 			<Button secondary onclick={() => (latest_update = null)}>Later</Button>
 			<Button type="submit">Update</Button>

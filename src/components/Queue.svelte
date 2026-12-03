@@ -267,8 +267,9 @@
 							stroke-width="2.5"
 							stroke-linecap="round"
 							stroke-linejoin="round"
-							><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M9 6l6 6l-6 6" /></svg
 						>
+							<path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M9 6l6 6l-6 6" />
+						</svg>
 						History
 					</button>
 					<div class="h-full w-0 grow" style:-webkit-app-region="drag"></div>
@@ -354,10 +355,11 @@
 								viewBox="0 0 24 24"
 								width="24px"
 								fill="#e8eaed"
-								><path d="M0 0h24v24H0z" fill="none" /><path
-									d="M5 13h14v-2H5v2zm-2 4h14v-2H3v2zM7 7v2h14V7H7z"
-								/></svg
 							>
+								<path d="M0 0h24v24H0z" fill="none" /><path
+									d="M5 13h14v-2H5v2zm-2 4h14v-2H3v2zM7 7v2h14V7H7z"
+								/>
+							</svg>
 						</button>
 					{/if}
 				</h4>
@@ -442,32 +444,32 @@
 </aside>
 
 <style lang="sass">
+.selected
+	background-color: hsla(var(--hue), 16%, 42%, 0.5)
+:global(:focus)
 	.selected
-		background-color: hsla(var(--hue), 16%, 42%, 0.5)
-	:global(:focus)
-		.selected
-			background-color: hsla(var(--hue), 70%, 42%, 1)
-	aside
-		position: absolute
-		right: 0px
-		height: 100%
-		box-sizing: border-box
-		display: flex
-		pointer-events: none
-		overflow: hidden
-	.shadow
-		height: 100%
-		width: 20px
-		box-shadow: inset -20px 0 20px -20px #000000
-	.content
-		width: var(--right-sidebar-width)
-		background-color: #000000
-		pointer-events: all
-		overflow-y: scroll
-	.row
-		height: 54px
-		display: flex
-		align-items: center
-		padding: 0px 10px
-		box-sizing: border-box
+		background-color: hsla(var(--hue), 70%, 42%, 1)
+aside
+	position: absolute
+	right: 0px
+	height: 100%
+	box-sizing: border-box
+	display: flex
+	pointer-events: none
+	overflow: hidden
+.shadow
+	height: 100%
+	width: 20px
+	box-shadow: inset -20px 0 20px -20px #000000
+.content
+	width: var(--right-sidebar-width)
+	background-color: #000000
+	pointer-events: all
+	overflow-y: scroll
+.row
+	height: 54px
+	display: flex
+	align-items: center
+	padding: 0px 10px
+	box-sizing: border-box
 </style>

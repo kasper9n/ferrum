@@ -688,117 +688,117 @@
 </div>
 
 <style lang="sass">
-	.filter-guide span
-		background-color: hsla(var(--hue), 20%, 42%, 0.3)
-		padding: 2px 4px
-		border-radius: 3px
-	.tracklist :global
-		.odd
-			background-color: hsla(0, 0%, 90%, 0.06)
-		.selected
-			background-color: hsla(var(--hue), 20%, 42%, 0.8)
-	:global(:focus) .tracklist :global, .main-focus-element:focus :global
-		.selected
-			background-color: hsla(var(--hue), 70%, 46%, 1)
-	.tracklist :global
+.filter-guide span
+	background-color: hsla(var(--hue), 20%, 42%, 0.3)
+	padding: 2px 4px
+	border-radius: 3px
+.tracklist :global
+	.odd
+		background-color: hsla(0, 0%, 90%, 0.06)
+	.selected
+		background-color: hsla(var(--hue), 20%, 42%, 0.8)
+:global(:focus) .tracklist :global, .main-focus-element:focus :global
+	.selected
+		background-color: hsla(var(--hue), 70%, 46%, 1)
+.tracklist :global
+	contain: strict
+	display: flex
+	flex-direction: column
+	min-width: 0px
+	width: 100%
+	background-color: rgba(0, 0, 0, 0.01)
+	overflow: hidden
+	.row.table-header
+		position: relative
+	.cell
+		overflow: visible
+	.cell.sort span
+		font-weight: 500
+	.cell.sort span::after
+		content: '▲'
+		padding-left: 1px
+		scale: 0.8 0.5
+		display: inline-block
+	.desc .cell.sort span::after
+		content: '▼'
+	$row-height: 24px
+	.row
 		contain: strict
-		display: flex
-		flex-direction: column
-		min-width: 0px
 		width: 100%
-		background-color: rgba(0, 0, 0, 0.01)
+		height: $row-height
+		font-size: 12px
+		line-height: $row-height
+		box-sizing: border-box
+		position: absolute
+		&.playing.selected
+			color: #ffffff
+		&.playing
+			color: #00ffff
+	.cell
+		display: block
+		height: 100%
+		position: absolute
+		vertical-align: top
+		white-space: nowrap
 		overflow: hidden
-		.row.table-header
-			position: relative
-		.cell
-			overflow: visible
-		.cell.sort span
-			font-weight: 500
-		.cell.sort span::after
-			content: '▲'
-			padding-left: 1px
-			scale: 0.8 0.5
-			display: inline-block
-		.desc .cell.sort span::after
-			content: '▼'
-		$row-height: 24px
-		.row
-			contain: strict
-			width: 100%
-			height: $row-height
-			font-size: 12px
-			line-height: $row-height
-			box-sizing: border-box
-			position: absolute
-			&.playing.selected
-				color: #ffffff
-			&.playing
-				color: #00ffff
-		.cell
+		text-overflow: ellipsis
+		padding-left: 5px
+		padding-right: 5px
+		&:first-child
+			padding-left: 10px
+		&:last-child
+			padding-right: 0px
+		&.index, &.playCount, &.skipCount, &.duration
+			padding-left: 0px
+			padding-right: 10px
+			text-align: right
+		&.image:first-child
+			padding-left: 7px
+			padding-right: 3px
+	.playing > .index
+		background-repeat: no-repeat
+		background-size: 16px
+		background-position-y: center
+		background-position-x: calc(100% - 10px)
+		color: transparent
+		// We use background-image because setting it with innerHTML breaks row recycling updates
+		// #00ffff
+		background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2300ffff'%3E%3Cpath d='M0 0h24v24H0z' fill='none'/%3E%3Cpath d='M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z'/%3E%3C/svg%3E")
+	.playing.selected > .index
+		// #ffffff
+		background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ffffff'%3E%3Cpath d='M0 0h24v24H0z' fill='none'/%3E%3Cpath d='M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z'/%3E%3C/svg%3E")
+	.image
+		display: flex
+		align-items: center
+		img
 			display: block
+			object-fit: contain
+			height: 24px
+			width: 18px
+			padding: 3px 0
+		.error::before
+			content: ''
+			cursor: pointer
+			display: block
+			width: 100%
 			height: 100%
-			position: absolute
-			vertical-align: top
-			white-space: nowrap
-			overflow: hidden
-			text-overflow: ellipsis
-			padding-left: 5px
-			padding-right: 5px
-			&:first-child
-				padding-left: 10px
-			&:last-child
-				padding-right: 0px
-			&.index, &.playCount, &.skipCount, &.duration
-				padding-left: 0px
-				padding-right: 10px
-				text-align: right
-			&.image:first-child
-				padding-left: 7px
-				padding-right: 3px
-		.playing > .index
-			background-repeat: no-repeat
-			background-size: 16px
-			background-position-y: center
-			background-position-x: calc(100% - 10px)
-			color: transparent
-			// We use background-image because setting it with innerHTML breaks row recycling updates
-			// #00ffff
-			background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2300ffff'%3E%3Cpath d='M0 0h24v24H0z' fill='none'/%3E%3Cpath d='M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z'/%3E%3C/svg%3E")
-		.playing.selected > .index
-			// #ffffff
-			background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ffffff'%3E%3Cpath d='M0 0h24v24H0z' fill='none'/%3E%3Cpath d='M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z'/%3E%3C/svg%3E")
-		.image
-			display: flex
-			align-items: center
-			img
-				display: block
-				object-fit: contain
-				height: 24px
-				width: 18px
-				padding: 3px 0
-			.error::before
-				content: ''
-				cursor: pointer
-				display: block
-				width: 100%
-				height: 100%
-				background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 18" fill="%23ef4444"><path d="M9,4c-2.76,0 -5,2.24 -5,5c0,2.76 2.24,5 5,5c2.76,0 5,-2.24 5,-5c0,-2.76 -2.24,-5 -5,-5Zm0.5,7.5l-1,0l0,-1l1,0l0,1Zm0,-2l-1,0l0,-3l1,0l0,3Z"/></svg>')
-			.error.missing::before
-				cursor: default
-				background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 18"><rect x="0" y="0" width="18" height="18" fill="%232b2c31" rx="2" ry="2"/><path fill="%2345464a" d="M12.667,5l-5.332,1.195l-0,4.347c-0.993,-0.197 -2.002,0.557 -2.002,1.384c0,0.713 0.557,1.074 1.162,1.074c0.718,-0 1.504,-0.509 1.505,-1.546l0,-3.633l4,-0.82l0,2.875c-0.992,-0.196 -2,0.554 -2,1.38c0,0.714 0.572,1.077 1.174,1.077c0.713,0 1.492,-0.508 1.493,-1.545l-0,-5.788Z"/></svg>')
-		.dateAdded
-			font-variant-numeric: tabular-nums
-	.drag-line
-		position: absolute
-		width: 100%
-		height: 2px
-		background-color: var(--drag-line-color)
-		pointer-events: none
-	.col-drag-line
-		position: absolute
-		width: 2px
-		height: 100vh
-		background-color: var(--drag-line-color)
-		pointer-events: none
-		z-index: 5
+			background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 18" fill="%23ef4444"><path d="M9,4c-2.76,0 -5,2.24 -5,5c0,2.76 2.24,5 5,5c2.76,0 5,-2.24 5,-5c0,-2.76 -2.24,-5 -5,-5Zm0.5,7.5l-1,0l0,-1l1,0l0,1Zm0,-2l-1,0l0,-3l1,0l0,3Z"/></svg>')
+		.error.missing::before
+			cursor: default
+			background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 18"><rect x="0" y="0" width="18" height="18" fill="%232b2c31" rx="2" ry="2"/><path fill="%2345464a" d="M12.667,5l-5.332,1.195l-0,4.347c-0.993,-0.197 -2.002,0.557 -2.002,1.384c0,0.713 0.557,1.074 1.162,1.074c0.718,-0 1.504,-0.509 1.505,-1.546l0,-3.633l4,-0.82l0,2.875c-0.992,-0.196 -2,0.554 -2,1.38c0,0.714 0.572,1.077 1.174,1.077c0.713,0 1.492,-0.508 1.493,-1.545l-0,-5.788Z"/></svg>')
+	.dateAdded
+		font-variant-numeric: tabular-nums
+.drag-line
+	position: absolute
+	width: 100%
+	height: 2px
+	background-color: var(--drag-line-color)
+	pointer-events: none
+.col-drag-line
+	position: absolute
+	width: 2px
+	height: 100vh
+	background-color: var(--drag-line-color)
+	pointer-events: none
+	z-index: 5
 </style>

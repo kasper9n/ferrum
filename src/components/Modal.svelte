@@ -117,29 +117,29 @@
 </dialog>
 
 <style lang="sass">
-	.dragbar
-		-webkit-app-region: drag
-		height: 25px
-	h3
-		font-weight: 500
-		margin-bottom: 0.875rem
-	::backdrop
-		background-color: rgba(#000000, 0.4)
-	dialog
-		max-height: calc(100% - 40px)
-		color: inherit
-		box-sizing: border-box
-		box-shadow: 0px 0px 30px 0px rgba(#000000, 0.5)
-		background-color: rgba(#1b1d22, 75%)
-		backdrop-filter: saturate(3) blur(20px) brightness(1.25)
-		padding: 0
-		border: 1px solid rgba(#ffffff, 0.2)
-		border-radius: 7px
-	.padded
-		padding: 1.125rem
-		.buttons
-			margin-top: 1.125rem
+.dragbar
+	-webkit-app-region: drag
+	height: 25px
+h3
+	font-weight: 500
+	margin-bottom: 0.875rem
+::backdrop
+	background-color: rgba(#000000, 0.4)
+dialog
+	max-height: calc(100% - 40px)
+	color: inherit
+	box-sizing: border-box
+	box-shadow: 0px 0px 30px 0px rgba(#000000, 0.5)
+	background-color: rgba(#1b1d22, 75%)
+	backdrop-filter: saturate(3) blur(20px) brightness(1.25)
+	padding: 0
+	border: 1px solid rgba(#ffffff, 0.2)
+	border-radius: 7px
+.padded
+	padding: 1.125rem
 	.buttons
-		display: flex
-		justify-content: flex-end
+		margin-top: 1.125rem
+.buttons
+	display: flex
+	justify-content: flex-end
 </style>

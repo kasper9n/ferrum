@@ -81,11 +81,11 @@
 <slot></slot>
 
 <style lang="sass">
-	:global(html)
-		background-color: #000000
-		-webkit-tap-highlight-color: transparent
-	:global(body)
-		font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji
-		font-size: 18px
-		color: #f2f2f2
+:global(html)
+	background-color: #000000
+	-webkit-tap-highlight-color: transparent
+:global(body)
+	font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji
+	font-size: 18px
+	color: #f2f2f2
 </style>

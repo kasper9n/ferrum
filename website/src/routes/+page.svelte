@@ -43,24 +43,24 @@
 </Revealed>
 
 <style lang="sass">
-	h1
-		background: linear-gradient(130deg,#3EFF8A 10%,#03B5FF 90%)
-		background-clip: text
-		text-fill-color: transparent
-		-webkit-text-fill-color: transparent
-	.gradient
-		will-change: contents
-		animation: show-gradient 3s ease-in-out forwards
+h1
+	background: linear-gradient(130deg,#3EFF8A 10%,#03B5FF 90%)
+	background-clip: text
+	text-fill-color: transparent
+	-webkit-text-fill-color: transparent
+.gradient
+	will-change: contents
+	animation: show-gradient 3s ease-in-out forwards
+	opacity: 0
+	&.gradient-1
+		background: conic-gradient(from 230.29deg at 50% 50%,#3EFF8A 0deg,#03B5FF 90deg,#3EFF8A 180deg,#03B5FF 270deg,#1fff8b 360deg)
+@keyframes show-gradient
+	0%
 		opacity: 0
-		&.gradient-1
-			background: conic-gradient(from 230.29deg at 50% 50%,#3EFF8A 0deg,#03B5FF 90deg,#3EFF8A 180deg,#03B5FF 270deg,#1fff8b 360deg)
-	@keyframes show-gradient
-		0%
-			opacity: 0
-		50%
-			opacity: 0.7
-		100%
-			opacity: 0.5
-	.ripple
-		box-shadow: 0px 0px 0px 1px hsla(0, 0%, 100%, 0.1), 0px 0px 0px 4px hsla(0, 0%, 100%, 0.15)
+	50%
+		opacity: 0.7
+	100%
+		opacity: 0.5
+.ripple
+	box-shadow: 0px 0px 0px 1px hsla(0, 0%, 100%, 0.1), 0px 0px 0px 4px hsla(0, 0%, 100%, 0.15)
 </style>

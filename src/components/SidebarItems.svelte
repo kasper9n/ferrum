@@ -226,8 +226,10 @@
 					xmlns="http://www.w3.org/2000/svg"
 					width="24"
 					height="24"
-					viewBox="0 0 24 24"><path d="M21 12l-18 12v-24z"></path></svg
+					viewBox="0 0 24 24"
 				>
+					<path d="M21 12l-18 12v-24z"></path>
+				</svg>
 
 				<!-- svelte-ignore a11y_interactive_supports_focus -->
 				<div
@@ -360,55 +362,55 @@
 </div>
 
 <style lang="sass">
-	.item.active
+.item.active
+	box-shadow: inset 2px 0px 0px 0px hsl(var(--hue), 70%, 60%)
+	background-image: linear-gradient(90deg, hsl(var(--hue), 45%, 30%) 30%, transparent 66.6666%)
+	background-position: 0% 0%
+:global(aside :focus)
+	.active
 		box-shadow: inset 2px 0px 0px 0px hsl(var(--hue), 70%, 60%)
-		background-image: linear-gradient(90deg, hsl(var(--hue), 45%, 30%) 30%, transparent 66.6666%)
-		background-position: 0% 0%
-	:global(aside :focus)
-		.active
-			box-shadow: inset 2px 0px 0px 0px hsl(var(--hue), 70%, 60%)
-			background-image: linear-gradient(90deg, hsl(var(--hue), 70%, 46%) 30%, transparent 66.6666%)
-	.item
-		display: flex
-		align-items: center
-		margin-right: 10px
-		box-sizing: border-box
-		z-index: 1
-		background-position: 100% 0%
-		background-size: 150% 150%
-		transition: 260ms background-position cubic-bezier(0, 0.02, 0.2, 1)
-	.item.droppable .text
-		border-radius: 6px
-		box-shadow: inset 0px 0px 0px 2px var(--accent-1)
-		background-color: hsla(var(--hue), 74%, 53%, 0.25)
-	.item.droppable-above .text
-		box-shadow: 0px -1px 0px 0px var(--accent-1), inset 0px 1px 0px 0px var(--accent-1)
-	.item.droppable-below .text
-		box-shadow: 0px 1px 0px 0px var(--accent-1), inset 0px -1px 0px 0px var(--accent-1)
-	.sub
-		display: none
-		&.show
-			display: block
-	.arrow
-		margin-left: 2px
-		margin-right: -8px
-		padding: 6px
-		width: 19px
-		height: 19px
-		z-index: 1
-		flex-shrink: 0
-		fill: white
-		transition: 140ms transform var(--cubic-out)
-	.show > svg.arrow
-		transform: rotate(90deg)
-	.text
-		white-space: nowrap
-		overflow: hidden
-		text-overflow: ellipsis
-		padding-right: 10px
-		padding-left: 8px
-		height: 24px
-		line-height: 24px
-		flex-grow: 1
-		position: relative
+		background-image: linear-gradient(90deg, hsl(var(--hue), 70%, 46%) 30%, transparent 66.6666%)
+.item
+	display: flex
+	align-items: center
+	margin-right: 10px
+	box-sizing: border-box
+	z-index: 1
+	background-position: 100% 0%
+	background-size: 150% 150%
+	transition: 260ms background-position cubic-bezier(0, 0.02, 0.2, 1)
+.item.droppable .text
+	border-radius: 6px
+	box-shadow: inset 0px 0px 0px 2px var(--accent-1)
+	background-color: hsla(var(--hue), 74%, 53%, 0.25)
+.item.droppable-above .text
+	box-shadow: 0px -1px 0px 0px var(--accent-1), inset 0px 1px 0px 0px var(--accent-1)
+.item.droppable-below .text
+	box-shadow: 0px 1px 0px 0px var(--accent-1), inset 0px -1px 0px 0px var(--accent-1)
+.sub
+	display: none
+	&.show
+		display: block
+.arrow
+	margin-left: 2px
+	margin-right: -8px
+	padding: 6px
+	width: 19px
+	height: 19px
+	z-index: 1
+	flex-shrink: 0
+	fill: white
+	transition: 140ms transform var(--cubic-out)
+.show > svg.arrow
+	transform: rotate(90deg)
+.text
+	white-space: nowrap
+	overflow: hidden
+	text-overflow: ellipsis
+	padding-right: 10px
+	padding-left: 8px
+	height: 24px
+	line-height: 24px
+	flex-grow: 1
+	position: relative
 </style>

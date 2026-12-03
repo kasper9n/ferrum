@@ -12,15 +12,15 @@
 </div>
 
 <style lang="sass">
-	.drag-ghost
-		font-size: 14px
-		top: -1000px
-		position: absolute
-		background-color: transparent
-		padding-left: 3px
-		div
-			background-color: var(--drag-bg-color)
-			padding: 4px 8px
-			max-width: 300px
-			border-radius: 3px
+.drag-ghost
+	font-size: 14px
+	top: -1000px
+	position: absolute
+	background-color: transparent
+	padding-left: 3px
+	div
+		background-color: var(--drag-bg-color)
+		padding: 4px 8px
+		max-width: 300px
+		border-radius: 3px
 </style>

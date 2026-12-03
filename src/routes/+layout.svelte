@@ -251,16 +251,20 @@
 								onclick={async () => {
 									media_keys_result = null
 									media_keys_result = await ipc_renderer.invoke('init_media_keys', false)
-								}}>Retry</Button
+								}}
 							>
+								Retry
+							</Button>
 							<Button
 								type="button"
 								secondary
 								thin
 								onclick={() => {
 									media_keys_result = null
-								}}>Ignore</Button
+								}}
 							>
+								Ignore
+							</Button>
 						{:else if media_keys_result.needs_accessibility_permission}
 							Do you want to Ferrum to control the media keys? You may need to delete and re-add the
 							app from the accessibility list
@@ -272,16 +276,20 @@
 								onclick={async () => {
 									media_keys_result = null
 									media_keys_result = await ipc_renderer.invoke('init_media_keys', true)
-								}}>Give permission</Button
+								}}
 							>
+								Give permission
+							</Button>
 							<Button
 								type="button"
 								secondary
 								thin
 								onclick={() => {
 									media_keys_result = null
-								}}>Ignore</Button
+								}}
 							>
+								Ignore
+							</Button>
 						{/if}
 					</div>
 				</div>
@@ -340,56 +348,56 @@
 <DragGhost />
 
 <style lang="sass">
-	:global(:root)
-		--cubic-out: cubic-bezier(0.33, 1, 0.68, 1)
-		--player-bg-color: #17181c
-		--text-color: #e6e6e6
-		--drag-bg-color: #1e1f24
-		--drag-line-color: #0083f5
-		--empty-cover-bg-color: #2b2c31
-		--empty-cover-color: #45464a
-		--border-color: #333333
-		--accent-1: #2e5be0
-		--accent-2: #103fcb
-		--icon-color: #e6e6e6
-		--icon-highlight-color: #00ffff
-		--titlebar-height: 22px
-		--hue: 225
-		--right-sidebar-width: 250px
-	:global(html), :global(body)
-		background-color: #0D1115
-		height: 100%
-		color-scheme: dark
-	:global(body)
-		position: relative
-		width: 100%
-		margin: 0
-		box-sizing: border-box
-		background-image: linear-gradient(150deg, hsl(var(--hue), 60%, 10%), hsl(var(--hue), 20%, 6%))
-		color: var(--text-color)
-		font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif
-		user-select: none
-	.dropzone, .drag-overlay
-		position: fixed
-		width: 100%
-		height: 100%
-		top: 0px
-		left: 0px
-	.drag-overlay
-		display: flex
-		align-items: center
-		justify-content: center
-		background-color: rgba(#10161e, 0.9)
-		transition: all 100ms ease-in-out
-	main
-		height: 100%
-		max-height: 100%
-		display: flex
-		flex-direction: column
-	.meat
-		position: relative
-		height: 0px
-		display: flex
-		flex-direction: row
-		flex-grow: 1
+:global(:root)
+	--cubic-out: cubic-bezier(0.33, 1, 0.68, 1)
+	--player-bg-color: #17181c
+	--text-color: #e6e6e6
+	--drag-bg-color: #1e1f24
+	--drag-line-color: #0083f5
+	--empty-cover-bg-color: #2b2c31
+	--empty-cover-color: #45464a
+	--border-color: #333333
+	--accent-1: #2e5be0
+	--accent-2: #103fcb
+	--icon-color: #e6e6e6
+	--icon-highlight-color: #00ffff
+	--titlebar-height: 22px
+	--hue: 225
+	--right-sidebar-width: 250px
+:global(html), :global(body)
+	background-color: #0D1115
+	height: 100%
+	color-scheme: dark
+:global(body)
+	position: relative
+	width: 100%
+	margin: 0
+	box-sizing: border-box
+	background-image: linear-gradient(150deg, hsl(var(--hue), 60%, 10%), hsl(var(--hue), 20%, 6%))
+	color: var(--text-color)
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif
+	user-select: none
+.dropzone, .drag-overlay
+	position: fixed
+	width: 100%
+	height: 100%
+	top: 0px
+	left: 0px
+.drag-overlay
+	display: flex
+	align-items: center
+	justify-content: center
+	background-color: rgba(#10161e, 0.9)
+	transition: all 100ms ease-in-out
+main
+	height: 100%
+	max-height: 100%
+	display: flex
+	flex-direction: column
+.meat
+	position: relative
+	height: 0px
+	display: flex
+	flex-direction: row
+	flex-grow: 1
 </style>

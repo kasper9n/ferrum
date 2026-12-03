@@ -511,13 +511,17 @@
 						secondary
 						onclick={() => {
 							on_close()
-						}}>Go back</Button
+						}}
 					>
+						Go back
+					</Button>
 					<Button
 						onclick={() => {
 							dismiss_vis_epilepsy_warning()
-						}}>Continue</Button
+						}}
 					>
+						Continue
+					</Button>
 				</div>
 			</div>
 		{/if}

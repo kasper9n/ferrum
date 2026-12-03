@@ -381,10 +381,11 @@
 								fill="currentColor"
 								viewBox="0 0 24 24"
 								xmlns="http://www.w3.org/2000/svg"
-								><path
-									d="m13.789 7.155c.141-.108.3-.157.456-.157.389 0 .755.306.755.749v8.501c0 .445-.367.75-.755.75-.157 0-.316-.05-.457-.159-1.554-1.203-4.199-3.252-5.498-4.258-.184-.142-.29-.36-.29-.592 0-.23.107-.449.291-.591 1.299-1.002 3.945-3.044 5.498-4.243z"
-								/></svg
 							>
+								<path
+									d="m13.789 7.155c.141-.108.3-.157.456-.157.389 0 .755.306.755.749v8.501c0 .445-.367.75-.755.75-.157 0-.316-.05-.457-.159-1.554-1.203-4.199-3.252-5.498-4.258-.184-.142-.29-.36-.29-.592 0-.23.107-.449.291-.591 1.299-1.002 3.945-3.044 5.498-4.243z"
+								/>
+							</svg>
 						</div>
 						<div class="subtitle-text">
 							{image.index + 1} / {image.totalImages}
@@ -405,10 +406,11 @@
 								fill="currentColor"
 								viewBox="0 0 24 24"
 								xmlns="http://www.w3.org/2000/svg"
-								><path
-									d="m10.211 7.155c-.141-.108-.3-.157-.456-.157-.389 0-.755.306-.755.749v8.501c0 .445.367.75.755.75.157 0 .316-.05.457-.159 1.554-1.203 4.199-3.252 5.498-4.258.184-.142.29-.36.29-.592 0-.23-.107-.449-.291-.591-1.299-1.002-3.945-3.044-5.498-4.243z"
-								/></svg
 							>
+								<path
+									d="m10.211 7.155c-.141-.108-.3-.157-.456-.157-.389 0-.755.306-.755.749v8.501c0 .445.367.75.755.75.157 0 .316-.05.457-.159 1.554-1.203 4.199-3.252 5.498-4.258.184-.142.29-.36.29-.592 0-.23-.107-.449-.291-.591-1.299-1.002-3.945-3.044-5.498-4.243z"
+								/>
+							</svg>
 						</div>
 					</div>
 				{/if}
@@ -521,128 +523,128 @@
 </Modal>
 
 <style lang="sass">
-	$cover-size: 90px
-	.modal
-		width: 450px
-	.header
-		display: flex
-		align-items: stretch
-		min-height: $cover-size
-		&.has-subtitle
-			margin-bottom: 7px
-	.spacer
-		height: 15px
-	.text
-		flex-grow: 1
-		display: flex
-		flex-direction: column
-		justify-content: center
-	.name
-		font-size: 18px
-		font-weight: 500
-	.artist
-		font-size: 13px
-		opacity: 0.7
-	.cover-area
-		margin-right: 20px
-		position: relative
-		outline: none
-		&:focus .outline-element
-			box-shadow: 0px 0px 0px 2px var(--accent-1)
-		&.droppable .outline-element
-			box-shadow: 0px 0px 0px 2px var(--accent-1)
-		&:focus.droppable .outline-element
-			box-shadow: 0px 0px 0px 4px var(--accent-1)
-	.cover
-		transition: box-shadow 40ms ease-out
+$cover-size: 90px
+.modal
+	width: 450px
+.header
+	display: flex
+	align-items: stretch
+	min-height: $cover-size
+	&.has-subtitle
+		margin-bottom: 7px
+.spacer
+	height: 15px
+.text
+	flex-grow: 1
+	display: flex
+	flex-direction: column
+	justify-content: center
+.name
+	font-size: 18px
+	font-weight: 500
+.artist
+	font-size: 13px
+	opacity: 0.7
+.cover-area
+	margin-right: 20px
+	position: relative
+	outline: none
+	&:focus .outline-element
+		box-shadow: 0px 0px 0px 2px var(--accent-1)
+	&.droppable .outline-element
+		box-shadow: 0px 0px 0px 2px var(--accent-1)
+	&:focus.droppable .outline-element
+		box-shadow: 0px 0px 0px 4px var(--accent-1)
+.cover
+	transition: box-shadow 40ms ease-out
+	width: $cover-size
+	height: $cover-size
+	display: flex
+	align-items: center
+	justify-content: center
+	img
+		display: block
+		max-width: $cover-size
+		max-height: $cover-size
+	svg.cover-svg
+		display: block
+		padding: 26px
 		width: $cover-size
 		height: $cover-size
-		display: flex
-		align-items: center
-		justify-content: center
-		img
-			display: block
-			max-width: $cover-size
-			max-height: $cover-size
-		svg.cover-svg
-			display: block
-			padding: 26px
-			width: $cover-size
-			height: $cover-size
-			box-sizing: border-box
-			background: var(--empty-cover-bg-color)
-			fill: var(--empty-cover-color)
-			border-radius: 2px
-	.cover-subtitle
-		position: absolute
-		font-size: 11px
-		opacity: 0.8
-		width: 100%
-		margin-top: 1px
-		text-align: center
-		display: flex
-		align-items: center
-		justify-content: center
-		.subtitle-text
-			width: 36px
-		.arrow
-			margin-top: 1px
-			display: flex
-			color: #ffffff
-			&.unclickable
-				pointer-events: none
-				svg
-					opacity: 0.35
-		svg
-			background-color: transparent
-			outline: none
-			border: none
-			padding: 0px
-			opacity: 1
-			transition: 0.05s ease-out
-			&:active
-				opacity: 0.7
-				transform: scale(0.95)
-	.row
-		padding: 2px 0px
-		display: flex
-		align-items: center
-		line-height: normal
-		height: 27px
-	input
-		flex-grow: 1
-		font-size: 13px
-		padding: 3px 4px
-		background-color: transparent
-		color: inherit
-		border: 1px solid rgba(#ffffff, 0.25)
 		box-sizing: border-box
-		&.num
-			width: 30px
-			flex-grow: 0
-		&.big
-			width: 50px
-			flex-grow: 0
-		&.medium
-			width: 80px
-			flex-grow: 0
-		&:focus
-			outline: 2px solid var(--accent-1)
-			outline-offset: -1px
-	p
-		padding: 3px 0px
-		font-size: 13px
-		margin: 0px
-	.label
-		display: inline-block
-		text-align: right
+		background: var(--empty-cover-bg-color)
+		fill: var(--empty-cover-color)
+		border-radius: 2px
+.cover-subtitle
+	position: absolute
+	font-size: 11px
+	opacity: 0.8
+	width: 100%
+	margin-top: 1px
+	text-align: center
+	display: flex
+	align-items: center
+	justify-content: center
+	.subtitle-text
+		width: 36px
+	.arrow
+		margin-top: 1px
+		display: flex
+		color: #ffffff
+		&.unclickable
+			pointer-events: none
+			svg
+				opacity: 0.35
+	svg
+		background-color: transparent
+		outline: none
+		border: none
+		padding: 0px
+		opacity: 1
+		transition: 0.05s ease-out
+		&:active
+			opacity: 0.7
+			transform: scale(0.95)
+.row
+	padding: 2px 0px
+	display: flex
+	align-items: center
+	line-height: normal
+	height: 27px
+input
+	flex-grow: 1
+	font-size: 13px
+	padding: 3px 4px
+	background-color: transparent
+	color: inherit
+	border: 1px solid rgba(#ffffff, 0.25)
+	box-sizing: border-box
+	&.num
+		width: 30px
+		flex-grow: 0
+	&.big
+		width: 50px
+		flex-grow: 0
+	&.medium
 		width: 80px
-		margin-right: 8px
-		font-size: 12px
-		opacity: 0.7
-	.midtext
-		display: inline-block
-		width: 20px
-		text-align: center
-		line-height: normal
+		flex-grow: 0
+	&:focus
+		outline: 2px solid var(--accent-1)
+		outline-offset: -1px
+p
+	padding: 3px 0px
+	font-size: 13px
+	margin: 0px
+.label
+	display: inline-block
+	text-align: right
+	width: 80px
+	margin-right: 8px
+	font-size: 12px
+	opacity: 0.7
+.midtext
+	display: inline-block
+	width: 20px
+	text-align: center
+	line-height: normal
 </style>
