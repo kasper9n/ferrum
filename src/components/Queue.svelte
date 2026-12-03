@@ -59,10 +59,10 @@
 				if (index < $queue.past.length) {
 					return history_list?.scroll_to_index(index, 40)
 				}
-				index -= $queue.past.length
-				if ($queue.current && index === 0) {
+				if ($queue.current && index === $queue.past.length) {
 					return history_list?.scroll_to_index(index, 40)
 				}
+				index -= $queue.past.length
 				index -= Number(!!$queue.current)
 			}
 			if (index < $queue.user_queue.length) {

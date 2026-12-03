@@ -2,6 +2,7 @@
 
 ## Next
 - Fix large history not opening smoothly
+- Fix history scrolling all the way to the top when selecting the currently playing song with arrow keys
 
 ## 1.3.2 - 2026 Oct 19
 - Fix track context menu causing app to freeze
