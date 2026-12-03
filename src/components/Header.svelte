@@ -11,18 +11,18 @@
 	let { title, subtitle, description }: Props = $props()
 </script>
 
-<div class="relative px-5 pt-4 pb-5">
+<div class="relative px-5 pt-3 pb-2">
 	<div
 		class="absolute top-0 left-0 h-10 w-full"
 		class:dragbar={modals.count === 0 && is_mac}
 		class:queue-visible={$queue_visible}
 	></div>
-	<h3 class="m-0 pb-0.5 text-[19px] leading-none font-medium">
-		{title}
-		<div class="text-[13px] leading-4 opacity-70">{subtitle}</div>
-	</h3>
+	<div class="m-0 flex items-end justify-between pb-0.5">
+		<h3 class="text-[19px] leading-none font-medium">{title}</h3>
+		<div class="text-[13px] leading-4 font-medium opacity-70">{subtitle}</div>
+	</div>
 	{#if description}
-		<div class="mt-2.5 text-sm text-[13px] opacity-70">{description}</div>
+		<div class="mt-1.5 text-sm text-[13px] opacity-70">{description}</div>
 	{/if}
 </div>
 

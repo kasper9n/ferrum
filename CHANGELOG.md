@@ -1,6 +1,7 @@
 # Changelog
 
 ## Next
+- Make header more compact
 - Fix large history not opening smoothly
 - Fix history scrolling all the way to the top when selecting the currently playing song with arrow keys
 
