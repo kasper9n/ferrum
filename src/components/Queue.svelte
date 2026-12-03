@@ -7,7 +7,7 @@
 		queue,
 		type QueueItem,
 	} from '../lib/queue'
-	import { onDestroy } from 'svelte'
+	import { onDestroy, tick } from 'svelte'
 	import QueueItemComponent from './QueueItem.svelte'
 	import { dragged } from '#lib/drag-drop.ts'
 	import { get_track } from '#lib/data.svelte.ts'
@@ -236,8 +236,15 @@
 							if (show_history) {
 								const old_top = queue_element.scrollTop + history_rows * entry_height
 								queue_element.scrollTop = old_top
-								const top = old_top - entry_height * 5
-								indicator_scroll_anim.smooth_scroll_to(queue_element, top, 200)
+								const top = old_top - entry_height * 2.5
+								tick().then(() => {
+									if (!queue_element) {
+										return
+									}
+									queue_element.scrollTop = old_top
+									console.log({ old_top, top, entry_height, h: queue_element.scrollHeight })
+									indicator_scroll_anim.smooth_scroll_to(queue_element, top, 200)
+								})
 							} else {
 								queue_element.scrollTop = 0
 							}

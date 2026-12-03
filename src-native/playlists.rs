@@ -1,6 +1,6 @@
 use crate::data::Data;
 use crate::library_types::{
-	ItemId, Library, SpecialTrackListName, TRACK_ID_MAP, TrackID, TrackList, TrackListID,
+	ItemId, Library, SpecialTrackListName, TrackID, TrackList, TrackListID,
 	get_track_ids_from_item_ids,
 };
 use crate::str_to_option;
