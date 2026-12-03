@@ -671,7 +671,7 @@
 							<span>artist:apashe</span>
 						</div>
 						<div class="rounded-md bg-gray-300/5 px-3 py-2.5">
-							<span>album:"7 minutes dead"</span>
+							<span>album:"mirai sekai"</span>
 						</div>
 					</div>
 					<div class="mt-4 text-sm text-white/50">
